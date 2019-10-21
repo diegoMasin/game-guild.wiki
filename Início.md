@@ -1,1 +1,1 @@
-Bem vindo a Wiki do Game Guild
+# Bem vindo a Wiki do Game Guild
