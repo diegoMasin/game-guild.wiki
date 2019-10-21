@@ -12,4 +12,6 @@
 9. SE HOUVER DOMINIO PRÓPRIO, set o domínio(set em LOCAL_URL, a variável url do projeto);
 10. Faça o primeiro deploy, mesmo sem realizar as migrates;
 11. Em seguida realize uma execução de "python manage.py migrate";
-12. 
+12. Se achar necessário, caso o sistema não suba em DEBUG = False, executar "python manage.py collectstatic";
+13. Solicitar ao cliente imagens da logo da guilda em 60x60, e commitar para master;
+14. Iniciar os passos com o cliente de acesso do primeiro usuário, o líder;
