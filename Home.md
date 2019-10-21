@@ -1,1 +1,1 @@
-Welcome to the bdo_gestor_guilda wiki!
+### Bem vindo a Wiki do Game Guild
