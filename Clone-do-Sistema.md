@@ -13,5 +13,3 @@
 10. Faça o primeiro deploy, mesmo sem realizar as migrates;
 11. Em seguida realize uma execução de "python manage.py migrate";
 12. 
-
-
