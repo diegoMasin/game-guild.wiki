@@ -3,6 +3,8 @@
 * passwd: herokuc@melot20
 
 ### Oxion:
+* edgarpilottogaspar@gmail.com
+* oxionpvprevelacao1#
 ### CDW:
 ### TryHard:
 ### Savant:
