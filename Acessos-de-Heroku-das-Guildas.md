@@ -7,4 +7,6 @@
 * oxionpvprevelacao1#
 ### CDW:
 ### TryHard:
+* tryhardguild@gmail.com
+* @Jf)(Zb(:@d!N7g
 ### Savant:
