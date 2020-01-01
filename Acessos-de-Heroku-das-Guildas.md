@@ -6,6 +6,8 @@
 * edgarpilottogaspar@gmail.com
 * oxionpvprevelacao1#
 ### CDW:
+* wsfabricio@hotmail.com
+* CDWWinx123456
 ### TryHard:
 * tryhardguild@gmail.com
 * @Jf)(Zb(:@d!N7g
