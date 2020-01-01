@@ -11,4 +11,7 @@
 ### TryHard:
 * tryhardguild@gmail.com
 * @Jf)(Zb(:@d!N7g
+### Bravus
+* breitnersilva@gmail.com
+* Br@avus123
 ### Savant:
