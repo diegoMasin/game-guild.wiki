@@ -14,4 +14,7 @@
 ### Bravus
 * breitnersilva@gmail.com
 * Br@avus123
+### Doente_Mental:
+* diego-santos55@hotmail.com
+* FODEMINHAESPOSA#24
 ### Savant:
