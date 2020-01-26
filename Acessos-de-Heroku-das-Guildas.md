@@ -17,4 +17,7 @@
 ### Doente_Mental:
 * diego-santos55@hotmail.com
 * FODEMINHAESPOSA#24
+### Templarios:
+* zl_vilamatilde@hotmail.com
+* Admguilda2020_
 ### Savant:
