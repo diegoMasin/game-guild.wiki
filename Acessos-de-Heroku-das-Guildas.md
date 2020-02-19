@@ -20,4 +20,7 @@
 ### Templarios:
 * zl_vilamatilde@hotmail.com
 * Admguilda2020_
+### Game Master
+* gamemasterbdo2020@gmail.com
+* Gmaster20
 ### Savant:
