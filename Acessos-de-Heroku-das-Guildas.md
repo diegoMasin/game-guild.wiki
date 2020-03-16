@@ -23,4 +23,7 @@
 ### Game Master
 * gamemasterbdo2020@gmail.com
 * Gmaster20
+### Monster:
+* oziel235@hotmail.com
+* monster_2020
 ### Savant:
