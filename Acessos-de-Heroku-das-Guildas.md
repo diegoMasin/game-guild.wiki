@@ -26,4 +26,7 @@
 ### Monster:
 * oziel235@hotmail.com
 * monster_2020
+### SoltosEmBalenos
+* eduardomunizcontato@gmail.com
+* Soltosembalenos10.
 ### Savant:
