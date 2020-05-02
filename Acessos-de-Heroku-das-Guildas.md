@@ -59,4 +59,10 @@
 ### SUCC
 * lucas_telecaster@hotmail.com
 * @i7kb28cris
+### Backstab
+* backstabguild@gmail.com
+* BackstabGuild.2020
+### COMBO INFINITO
+* dgohenrique@gmail.com
+* Dyego@12
 ### Savant:
