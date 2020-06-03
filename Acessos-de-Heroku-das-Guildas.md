@@ -65,4 +65,7 @@
 ### COMBO INFINITO
 * dgohenrique@gmail.com
 * Dyego@1212
+### Pendragon
+* Pendragon.2221@gmail.com
+* Camila4526@
 ### Savant:
