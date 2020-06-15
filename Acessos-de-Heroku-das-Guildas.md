@@ -68,4 +68,7 @@
 ### Pendragon
 * Pendragon.2221@gmail.com
 * Camila4526@
+### Dsync
+* jhonnathan102010@hotmail.com
+* @henri065
 ### Savant:
