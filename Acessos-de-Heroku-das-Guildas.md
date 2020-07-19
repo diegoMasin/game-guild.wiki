@@ -74,4 +74,7 @@
 ### ForeverNight
 * l.silveira11@gmail.com
 * Ca110043921#
+### Haters
+* jereherrero14@gmail.com
+* zabuza1.
 ### Savant:
