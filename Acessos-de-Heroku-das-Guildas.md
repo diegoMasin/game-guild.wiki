@@ -77,4 +77,7 @@
 ### Haters
 * jereherrero14@gmail.com
 * zabuza1.
+### Rebirth
+* denispgon@gmail.com
+* T3np0r@r10
 ### Savant:
