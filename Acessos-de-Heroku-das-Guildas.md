@@ -80,4 +80,7 @@
 ### Rebirth
 * denispgon@gmail.com
 * T3np0r@r10
+### Haunted
+* vitormcs.97@outlook.com
+* Haunted1234
 ### Savant:
