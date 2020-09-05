@@ -83,4 +83,7 @@
 ### Haunted
 * vitormcs.97@outlook.com
 * Haunted1234
+### E7
+* b.alunarys@gmail.com
+* 05052000elenwan@
 ### Savant:
