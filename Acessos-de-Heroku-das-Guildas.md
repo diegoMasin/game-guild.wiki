@@ -89,4 +89,7 @@
 ### MostVPlayers
 * mostvplayers1@gmail.com
 * mostv1010@
+### TakeOver
+* jessyramos707@gmail.com
+* Pudim456@
 ### Savant:
