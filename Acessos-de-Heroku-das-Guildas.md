@@ -98,3 +98,6 @@
 ### Voodoo:
 * zbotsky@gmail.com
 * Batatadoce!1
+### Puzzle
+* dowrp1@gmail.com
+* D301197w@
