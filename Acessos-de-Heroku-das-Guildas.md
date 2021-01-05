@@ -101,3 +101,6 @@
 ### Puzzle
 * dowrp1@gmail.com
 * D301197w@
+### Agony
+* conseguiuve22@outlook.com
+* Hudison22
